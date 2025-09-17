@@ -1,0 +1,19 @@
+{
+  "name": "flc-website",
+  "version": "1.0.0",
+  "description": "Four Leaf Clover - Educate, Empower, Engage",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=/index.html",
+    "build-css": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "start": "npm run build-css & npm run dev"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0",
+    "live-server": "^1.2.2"
+  },
+  "keywords": ["website", "medical", "education", "media"],
+  "author": "Four Leaf Clover",
+  "license": "MIT"
+}
